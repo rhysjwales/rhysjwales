@@ -20,9 +20,9 @@ I'm an Identity and Access Management (IAM) and IT systems specialist from South
 
 **Identity and access management**
 
-- [iam-hr-csv-importer](https://github.com/rhysjwales/iam-hr-csv-importer): PowerShell 7 script that validates a messy HR CSV feed, cleans the good rows and quarantines bad ones with the exact failure reason.
-- [iam-jml-lifecycle-simulator](https://github.com/rhysjwales/iam-jml-lifecycle-simulator): PowerShell 7 joiner, mover and leaver sync that compares HR with a directory export and uses an RBAC matrix to list roles to grant, add or revoke, plus orphaned accounts.
-- [iam-access-review-sod-checker](https://github.com/rhysjwales/iam-access-review-sod-checker): PowerShell 7 access review that finds Separation of Duties conflicts and stale accounts, and builds a manager sign-off pack.
+- [iam-hr-csv-importer](https://github.com/rhysjwales/iam-hr-csv-importer): Excel workbook with a VBA macro for a generic enterprise ERP, where staff enter a name, email and job role and the macro uses a hidden RBAC role matrix to export one CSV row per user and entitlement.
+- [iam-jml-lifecycle-simulator](https://github.com/rhysjwales/iam-jml-lifecycle-simulator): PowerShell 7 joiner, mover and leaver sync that compares HR with a directory export and uses an RBAC matrix to list roles to grant, add or revoke, plus orphaned accounts. Supports `-WhatIf` dry runs, writes a JSON audit log and includes a test script.
+- [iam-access-review-sod-checker](https://github.com/rhysjwales/iam-access-review-sod-checker): PowerShell 7 access review that finds Separation of Duties conflicts and stale accounts, and builds a manager sign-off pack. Each finding gets a severity and recommended action, and an executive summary is written in Markdown.
 
 **Automation, web and other projects**
 

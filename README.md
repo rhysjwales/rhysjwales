@@ -36,6 +36,7 @@ I'm an Identity and Access Management (IAM) and IT systems specialist from South
 - [iam-rbac-tom-workshop-helper](https://github.com/rhysjwales/iam-rbac-tom-workshop-helper): browser-only tool that turns a raw user access export into candidate roles, draft birthright entitlements, common extras for decision and an outlier list, ready for an access-model workshop with data owners ([try it here](https://rhysj.wales/tools/rbac-tom-workshop/)).
 - [iam-safe-powershell-generator](https://github.com/rhysjwales/iam-safe-powershell-generator): browser-only tool that writes PowerShell scripts for routine identity tasks in Active Directory or Entra ID. Every script runs as a dry run by default and only makes changes when run with `-Execute` ([try it here](https://rhysj.wales/tools/safe-powershell-generator/)).
 - [iam-three-way-access-reconciler](https://github.com/rhysjwales/iam-three-way-access-reconciler): browser-only tool that reconciles access across an application export, Active Directory group members and SailPoint accounts, and lists exactly where the three disagree ([try it here](https://rhysj.wales/tools/access-reconciler/)).
+- [identity-drill](https://github.com/rhysjwales/identity-drill): browser-only Identity Drill for identity and access management controls in a fictional tenant, with Scenarios A, B and C ([try it here](https://rhysj.wales/tools/identity-drill/)).
 
 **Automation, AI tools and web**
 

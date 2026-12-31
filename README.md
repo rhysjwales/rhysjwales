@@ -1,6 +1,6 @@
 # Hi, I'm Rhys Jones
 
-I work in IT and identity and access management (IAM), and I'm based in Bridgend, South Wales. Most of my experience is with managing who can access what: Microsoft Entra ID, Active Directory, SailPoint and access reviews. These days I also build tools and games about securing AI and automating everyday work.
+I work in IT and identity and access management (IAM), and I'm based in South Wales. Most of my experience is with managing who can access what: Microsoft Entra ID, Active Directory, SailPoint and access reviews. These days I also build tools and games about securing AI and automating everyday work.
 
 [rhysj.wales](https://rhysj.wales) | [All my tools](https://rhysj.wales/tools/) | [hello@rhysj.wales](mailto:hello@rhysj.wales)
 
